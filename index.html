@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn Posts: Days 1 to 3</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;src:url(fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#fff;--ink:#0B0D10;--muted:#5A616B;--line:#E1E6ED;--accent:#E8431B;--soft:#F5F7FA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+header{padding:56px max(5vw,20px) 32px;max-width:1240px;margin:auto}
+h1{font:700 clamp(36px,6vw,64px)/1.02 "Space Grotesk",sans-serif;letter-spacing:-.03em;margin:0 0 14px}
+h1 span{color:var(--accent)}
+header p{color:var(--muted);max-width:62ch;margin:0}
+main{max-width:1240px;margin:auto;padding:0 max(5vw,20px) 80px;display:grid;gap:56px}
+.post{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:40px;align-items:start;border-top:2px solid var(--ink);padding-top:40px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.day{margin:0;color:var(--accent);font-weight:600}
+h2{font:700 30px/1.1 "Space Grotesk",sans-serif;margin:4px 0 18px}
+pre{white-space:pre-wrap;font:16px/1.6 Inter,system-ui,sans-serif;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:22px;margin:0 0 18px;max-width:70ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+button,.btn{font:600 16px Inter,sans-serif;min-height:46px;padding:0 20px;border-radius:10px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.ghost{background:#fff;color:var(--ink)}
+button:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.done{display:inline-flex;gap:8px;align-items:center;color:var(--muted)}.done input{width:20px;height:20px}
+.tips{background:var(--soft);border-radius:14px;padding:24px 28px}.tips h2{font-size:24px}.tips ol{margin:0;padding-left:20px}
+footer{text-align:center;color:var(--muted);padding:0 20px 40px;font-size:14px}
+@media(max-width:760px){.post{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<h1>LinkedIn posts, <span>days 1 to 3</span></h1>
+<p>Each post has its graphic and caption. Download the image, copy the caption, post it, then tick it off. Best time: weekdays around 2–4 pm Nigeria time (mid-morning in the US).</p>
+</header>
+<main>
+
+<article class="post">
+  <figure><img src="images/day1.png" alt="Back on the radar graphic" width="1080" height="1350" loading="lazy"></figure>
+  <div class="body">
+    <p class="day">Day 1</p>
+    <h2>Back on the radar</h2>
+    <pre id="cap0">It&#x27;s been a while since I posted here.
+
+The last time I was active on LinkedIn, I&#x27;d just finished a bootcamp and was still figuring out what kind of engineer I wanted to be.
+
+Since then: 4+ years building software. I started on the backend with .NET at Nupat Technologies and Walure Capital, building the systems people never see.
+
+These days I spend most of my time on the other side of the screen: frontend, React, and web experiences that are fast, clear and easy to use.
+
+Outside of code, I&#x27;ve always been drawn to aviation. I like an industry where every detail matters and nothing leaves the ground until it&#x27;s ready.
+
+I try to bring that same mindset to my work.
+
+I&#x27;ll be sharing more here: things I&#x27;m building, lessons from the work, and some aviation along the way.
+
+Good to be back.
+
+#SoftwareEngineering #FrontendDevelopment #React #Aviation</pre>
+    <div class="actions">
+      <button type="button" data-copy="cap0">Copy caption</button>
+      <a class="btn ghost" href="images/day1.png" download="linkedin-day1.png">Download image</a>
+    </div>
+    <label class="done"><input type="checkbox" data-done="0"> Posted</label>
+  </div>
+</article>
+<article class="post">
+  <figure><img src="images/day2.png" alt="People don&#x27;t read. They scan. graphic" width="1080" height="1350" loading="lazy"></figure>
+  <div class="body">
+    <p class="day">Day 2</p>
+    <h2>People don&#x27;t read. They scan.</h2>
+    <pre id="cap1">Something I keep relearning: people don&#x27;t read websites. They scan them.
+
+In the first few seconds, every visitor is quietly asking two questions:
+
+Am I in the right place?
+What do I do next?
+
+If a page can&#x27;t answer both almost instantly, nothing else on it matters. Not the animations, not the clever copy, not the colour palette.
+
+So before I design anything, I ask: what does someone need to see in the first 3 seconds? Everything else is built around that.
+
+Clarity beats clever, every time.
+
+#WebDesign #UX #FrontendDevelopment</pre>
+    <div class="actions">
+      <button type="button" data-copy="cap1">Copy caption</button>
+      <a class="btn ghost" href="images/day2.png" download="linkedin-day2.png">Download image</a>
+    </div>
+    <label class="done"><input type="checkbox" data-done="1"> Posted</label>
+  </div>
+</article>
+<article class="post">
+  <figure><img src="images/day3.png" alt="Reliability is a habit graphic" width="1080" height="1350" loading="lazy"></figure>
+  <div class="body">
+    <p class="day">Day 3</p>
+    <h2>Reliability is a habit</h2>
+    <pre id="cap2">Pilots run a checklist before every flight, even the ones with 20,000 hours in the logbook.
+
+Not because they&#x27;ve forgotten how to fly. Because experience breeds confidence, and confidence is exactly when steps get skipped.
+
+Aviation learned this the hard way and built a culture around it: reliability isn&#x27;t talent, it&#x27;s a habit.
+
+I borrowed the idea. Before anything I build goes live, I run my own pre-launch checklist:
+
+Mobile view: checked
+Load speed: checked
+Every link: clicked
+Every form: submitted
+
+Ten minutes. It&#x27;s the cheapest insurance in the job.
+
+What&#x27;s one habit from outside tech that made you better at your work?
+
+#Aviation #SoftwareEngineering #QualityAssurance #WebDevelopment</pre>
+    <div class="actions">
+      <button type="button" data-copy="cap2">Copy caption</button>
+      <a class="btn ghost" href="images/day3.png" download="linkedin-day3.png">Download image</a>
+    </div>
+    <label class="done"><input type="checkbox" data-done="2"> Posted</label>
+  </div>
+</article>
+<section class="tips">
+<h2>Before you post</h2>
+<ol>
+<li>Read the Day 1 caption once and make sure every detail matches your story.</li>
+<li>On LinkedIn, start a post, add the image first, then paste the caption.</li>
+<li>Reply to every comment within the first hour; it helps the post travel.</li>
+</ol>
+</section>
+</main>
+<footer>Built by Mustapha Fathiu · fathiu.com</footer>
+<script>
+{
+const st=()=>{try{return JSON.parse(localStorage.getItem('li-done')||'{}')}catch(e){return {}}};
+document.querySelectorAll('[data-done]').forEach(cb=>{const s=st();cb.checked=!!s[cb.dataset.done];cb.addEventListener('change',()=>{const s=st();s[cb.dataset.done]=cb.checked;try{localStorage.setItem('li-done',JSON.stringify(s))}catch(e){}})});
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+const t=document.getElementById(b.dataset.copy).textContent;
+try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press copy'}
+setTimeout(()=>b.textContent='Copy caption',1800)}));
+}
+</script>
+</body>
+</html>
